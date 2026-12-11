@@ -1,0 +1,49 @@
+{
+  "centre": 0.5,
+  "width": 0.2,
+  "L": 0.05,
+  "depth": 0.05,
+  "grid": 121,
+  "cases": [
+    {
+      "dT_K": 5.0,
+      "ra": 48011,
+      "q_nondim": 2.153,
+      "power_W": 0.015,
+      "chip_side_gap_pct": 10.9,
+      "iterations": 54550
+    },
+    {
+      "dT_K": 10.0,
+      "ra": 96023,
+      "q_nondim": 2.513,
+      "power_W": 0.034,
+      "chip_side_gap_pct": 10.9,
+      "iterations": 49900
+    },
+    {
+      "dT_K": 20.0,
+      "ra": 192046,
+      "q_nondim": 2.939,
+      "power_W": 0.08,
+      "chip_side_gap_pct": 10.8,
+      "iterations": 45200
+    },
+    {
+      "dT_K": 40.0,
+      "ra": 384091,
+      "q_nondim": 3.435,
+      "power_W": 0.186,
+      "chip_side_gap_pct": 10.5,
+      "iterations": 40900
+    },
+    {
+      "dT_K": 60.0,
+      "ra": 576137,
+      "q_nondim": 3.754,
+      "power_W": 0.305,
+      "chip_side_gap_pct": 10.4,
+      "iterations": 38800
+    }
+  ]
+}
