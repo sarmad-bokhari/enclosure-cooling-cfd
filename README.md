@@ -101,4 +101,4 @@ enclosure_study.py              the engineering study
 
 ## About
 
-Mechanical engineer working in CFD, FEA and numerical simulation (Python, MATLAB). I take on thermal and flow analysis projects. Contact: *add your Fiverr link here*.
+Mechanical engineer working in CFD, FEA and numerical simulation (Python, MATLAB). I take on thermal and flow analysis projects. Contact: [Fiver Link](https://www.fiverr.com/sarmadbokhari)
